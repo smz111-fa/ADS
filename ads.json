@@ -2,7 +2,14 @@
   "ads": [
     {
       "ID": 740,
-      "Title": "شورش در شهر",
+      "Title": "شورش در شهر740",
+      "Text": "بازی جذاب شورش در شهر 3 سگا را روی موبایل داشته باش!",
+      "Image": "https://raw.githubusercontent.com/smz111-fa/ADS/main/images/414.jpg",
+      "Link": "https://cafebazaar.ir/app/com.draco.ludere.sor3"
+    },
+    {
+      "ID": 415,
+      "Title": "شورش در شهر415",
       "Text": "بازی جذاب شورش در شهر 3 سگا را روی موبایل داشته باش!",
       "Image": "https://raw.githubusercontent.com/smz111-fa/ADS/main/images/414.jpg",
       "Link": "https://cafebazaar.ir/app/com.draco.ludere.sor3"
